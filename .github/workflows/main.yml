@@ -25,6 +25,7 @@ jobs:
       - name: Ejecutar codigo
         env:
           MLFLOW_TRACKING_URI: ${{ vars.MLFLOW_URI }}
+          MLFLOW_ALLOW_FILE_STORE: "true"
         run: python regresion.py
 
   publish:
